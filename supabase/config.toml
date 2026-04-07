@@ -1,0 +1,7 @@
+project_id = "tgmzpewpxexttgppvhjw"
+
+[functions.shop-assistant]
+verify_jwt = false
+
+[functions.lalaji-advisor]
+verify_jwt = false
